@@ -24,6 +24,8 @@ There are no PhD projects at the moment, but they will appear here when availabl
 
 ### Master Internships
 
+- **Intenship project**: _Fast variational inference for the early characterisation of massive black-hole binaries with LISA._ Co-supervised by [Jean-Baptiste Bayle](https://inspirehep.net/authors/1881111) and me. Details: [pdf offer](/assets/opportunities/internship_offer_2027_LISA.pdf).
+
 
 
 Prospective students interested in doing a Master's internship (M2) with me in our team should send an email to [tobias.liaudat@cea.fr](mailto:tobias.liaudat@cea.fr). The email should include a CV, and, if possible, a transcript of grades, and the research project of interest, which can be one of the proposed projects listed below (if any) or the topics the student is interested in that are aligned with our research (see [Publications]({{ site.baseurl }}{% link _pages/publications.md %}). If the student's expertise matches my research interests I will reply to discuss the posibilities of an internship. 
