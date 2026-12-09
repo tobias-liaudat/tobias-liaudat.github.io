@@ -17,9 +17,9 @@ There are no postdoc positions at the moment, but they will appear here when ava
 
 ### PhD projects
 
-<!-- Three PhD projects will be opening soon for a start date of October 2025. Stay tuned for more info!  -->
+<!-- There are no PhD projects at the moment, but they will appear here when available. -->
 
-There are no PhD projects at the moment, but they will appear here when available.
+- **PhD project**: _Fast variational inference for the early characterisation of massive black-hole binaries with LISA._ Co-supervised by [Jean-Baptiste Bayle](https://inspirehep.net/authors/1881111), [Jérôme Bobin](https://scholar.google.com/citations?user=2IWDmk8AAAAJ&hl=en&oi=ao) and me. Details: [pdf offer](/assets/opportunities/PhD_offer_LISA_2026-2027.pdf).
 
 
 ### Master Internships
