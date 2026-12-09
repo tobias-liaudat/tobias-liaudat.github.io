@@ -10,12 +10,7 @@ nav_order: 2
 
 ### Postdocs
 
-- [2025 - ...] **Dr. Tom Sprunck**
-    <a href="https://sprunckt.github.io" title="Webpage"><i class="fas fa-globe"></i></a>
-    <a href="https://scholar.google.com/citations?user=j7UE9twAAAAJ&hl=en&oi=ao" title="Google Scholar"><i class="ai ai-google-scholar"></i></a> 
-    <a href="https://github.com/Sprunckt" title="GitHub"><i class="fab fa-github"></i></a>
-    <a href="https://www.linkedin.com/in/tom-sprunck-4138211b7/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
-
+No students at the moment.
 
 ### PhD students
 
@@ -54,6 +49,13 @@ I maintain collaborations mostly in France and UK.
 
 
 ### Alumni
+
+- [2025-2026, postdoc] **Dr. Tom Sprunck**
+    <a href="https://sprunckt.github.io" title="Webpage"><i class="fas fa-globe"></i></a>
+    <a href="https://scholar.google.com/citations?user=j7UE9twAAAAJ&hl=en&oi=ao" title="Google Scholar"><i class="ai ai-google-scholar"></i></a> 
+    <a href="https://github.com/Sprunckt" title="GitHub"><i class="fab fa-github"></i></a>
+    <a href="https://www.linkedin.com/in/tom-sprunck-4138211b7/" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+    - Now staff researcher at CEREMA, Strasbourg, France.
 
 - [2025-2026, Master student] **Seif Zaafouri**
     <a href="https://github.com/seif-zaafouri" title="GitHub"><i class="fab fa-github"></i></a>
